@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payment Form</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body class="bg-light p-4">
+
+    <div class="container mt-4">
+        <div class="card shadow-sm">
+            <div class="card-header bg-white pt-3 pb-2">
+                <h3 class="mb-0"><strong>Payment form example</strong></h3>
+            </div>
+
+            <div class="card-body">
+                <div class="alert alert-danger p-2 mb-4" role="alert">
+                    Some fields are missing
+                </div>
+
+                <form class="row g-3" action="#" method="POST">
+
+                    <div class="col-md-5">
+                        <label for="cardNumber" class="form-label">Card #</label>
+                        <input type="text" class="form-control" id="cardNumber" placeholder="XXXXXXXXXXXXXXXX" required>
+                    </div>
+                    <div class="col-md-3">
+                        <label for="cvc" class="form-label">CVC #</label>
+                        <input type="text" class="form-control" id="cvc" placeholder="0000" required>
+                    </div>
+                    <div class="col-md-4">
+                        <label for="amount" class="form-label">Amount</label>
+                        <div class="d-flex align-items-center">
+                            <strong class="me-2">$</strong>
+                            <input type="number" class="form-control" id="amount" placeholder="Amount">
+                        </div>
+                    </div>
+
+                    <div class="col-md-6">
+                        <label for="firstName" class="form-label">First Name</label>
+                        <input type="text" class="form-control" id="firstName" required>
+                    </div>
+                    <div class="col-md-6">
+                        <label for="lastName" class="form-label">Last Name</label>
+                        <input type="text" class="form-control" id="lastName" required>
+                    </div>
+
+                    <div class="col-md-6">
+                        <label for="email" class="form-label">Email</label>
+                        <input type="email" class="form-control" id="email" required>
+                    </div>
+                    <div class="col-md-6">
+                        <label for="date" class="form-label">Expiration Date</label>
+                        <input type="date" class="form-control" id="date" required>
+                    </div>
+
+                    <div class="col-md-6">
+                        <label for="city" class="form-label">City</label>
+                        <input type="text" class="form-control" id="city" required>
+                    </div>
+                    <div class="col-md-4">
+                        <label for="state" class="form-label">State</label>
+                        <select class="form-select" id="state" required>
+                            <option selected disabled value="">Pick a state</option>
+
+                        </select>
+                    </div>
+                    <div class="col-md-2">
+                        <label for="postalCode" class="form-label">Postal Code</label>
+                        <input type="text" class="form-control" id="postalCode" required>
+                    </div>
+
+                    <div class="col-md-6 mt-4">
+                        <label class="form-label d-block">We accept:</label>
+
+                        <div class="btn-group" role="group" aria-label="Payment Methods">
+
+                            <input type="radio" class="btn-check" name="paymentOptions" id="mc" autocomplete="off"
+                                required>
+                            <label class="btn btn-outline-secondary px-3" for="mc">
+                                <i class="fa-brands fa-cc-mastercard fs-5"></i>
+                            </label>
+
+                            <input type="radio" class="btn-check" name="paymentOptions" id="visa" autocomplete="off">
+                            <label class="btn btn-outline-secondary px-3" for="visa">
+                                <i class="fa-brands fa-cc-visa fs-5"></i>
+                            </label>
+
+                            <input type="radio" class="btn-check" name="paymentOptions" id="diners" autocomplete="off">
+                            <label class="btn btn-outline-secondary px-3" for="diners">
+                                <i class="fa-brands fa-cc-diners-club fs-5"></i>
+                            </label>
+
+                            <input type="radio" class="btn-check" name="paymentOptions" id="amex" autocomplete="off">
+                            <label class="btn btn-outline-secondary px-3" for="amex">
+                                <i class="fa-brands fa-cc-amex fs-5"></i>
+                            </label>
+
+
+                        </div>
+                    </div>
+                    <div class="col-md-6 mt-4">
+                        <label for="message" class="form-label">Message</label>
+                        <textarea class="form-control" id="message" rows="2"></textarea>
+                        <div class="form-text">Add any notes here.</div>
+                    </div>
+
+                </form>
+            </div>
+            <div class="card-footer bg-light d-flex justify-content-end p-3">
+                <button type="button" class="btn btn-secondary me-2">Cancel</button>
+                <button type="submit" class="btn btn-primary">Send</button>
+            </div>
+
+        </div>
+    </div>
+
+</body>
+
+</html>
